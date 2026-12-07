@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Senja Cup — sepak bola 5 lawan 5</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0f172a;
+    min-height: 100%;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+  }
+  #game {
+    width: min(1280px, 96vw);
+    height: auto;
+    aspect-ratio: 1280 / 800;
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+    background: #1e293b;
+    cursor: pointer;
+  }
+  .help {
+    color: #cbd5e1;
+    font-size: 14px;
+    text-align: center;
+    max-width: 1280px;
+    line-height: 1.5;
+  }
+  .help b { color: #fde68a; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<p class="help">
+  <b>Senja Cup</b> — Senja FC vs Ombak FC, 5 lawan 5, 90 menit.
+  WASD / panah untuk bergerak, <b>Shift</b> sprint, <b>Space</b> oper (tahan untuk tembak),
+  <b>Tab</b> ganti pemain, klik untuk pilih pemain, <b>P</b> jeda, <b>R</b> ulang, <b>Enter</b> kickoff.
+</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
